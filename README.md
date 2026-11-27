@@ -6,7 +6,7 @@ An AI-powered study assistant that helps students learn faster by generating sum
 
 ## 🚀 Live Demo
 
-👉 https://your-vercel-url.vercel.app
+👉 [Try NoteMind AI](https://note-mind-ai-ten.vercel.app/)
 
 ---
 
